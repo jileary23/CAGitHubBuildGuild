@@ -229,6 +229,8 @@
       .notes-panel li + li { margin-top: 10px; }
       .notes-panel li ul { margin-top: 8px; }
       .notes-panel strong { color: var(--cp-text); }
+      .notes-panel a { color: var(--cp-link); text-decoration: underline; text-underline-offset: 3px; }
+      .notes-panel a:focus-visible { outline: 3px solid var(--cp-blue); outline-offset: 4px; border-radius: 3px; }
       .disclaimer { margin: 0 0 16px; padding: 10px 14px; border: 1px dashed var(--cp-border-strong); border-radius: 10px; color: var(--cp-text-soft); font-size: 0.78rem; }
 
       .callout { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 22px; align-items: center; padding: 30px; border: 1px solid var(--cp-blue); border-radius: 16px; background: var(--cp-blue-soft); margin-bottom: 46px; }
@@ -373,10 +375,10 @@
                 <div class="session-content"><h3>Agentic Development with GitHub Copilot</h3><p>Explore multi-step agents, custom instructions, and orchestration patterns in practice.</p></div>
                 <div class="session-footer"><span>Friday · 11:00 AM–12:00 PM PT</span><a href="https://forms.cloud.microsoft/r/rA3U3zdEDg" target="_blank" rel="noreferrer">Suggest a topic ↗</a></div>
               </article>
-              <article class="session-card" data-status="past" data-date="2026-11-18T12:00" data-search="ca build guild november modernizing legacy apps recording">
+              <article class="session-card" data-status="past" data-date="2026-11-18T12:00" data-search="ca build guild november modernizing legacy apps recording notes azure catalyst ignite">
                 <div class="session-top"><div class="date-block">Nov 2026<b>18</b></div><a class="tag recording" href="https://livesend.microsoft.com/i/PNZCU187XoWl4DF7zWpUghUin07FVTKsS2gXfVyXXea2Q838IaShK1McbPLUSSIGN3UsP44Pb2AEA0c___8zxzgDGQn6CslOBhB7Sm0Y4GNoyPLUSSIGN___ZQstMNDQJa9WMpkYy49N9___LcTw" target="_blank" rel="noreferrer">Watch recording ↗</a></div>
                 <div class="session-content"><h3>Modernizing Legacy Apps with GitHub Copilot</h3><p>Practical approaches to understand, refactor, and modernize legacy codebases.</p></div>
-                <div class="session-footer"><span>60 min · Session</span></div>
+                <div class="session-footer"><span>60 min · Session</span><a href="#november-18-notes">Notes &amp; resources ↘</a></div>
               </article>
               <article class="session-card" data-status="upcoming" data-date="2026-12-16T12:00" data-search="ca build guild december data ai developers upcoming">
                 <div class="session-top"><div class="date-block">Dec 2026<b>16</b></div><span class="tag">Upcoming</span></div>
@@ -471,6 +473,34 @@
                 <li>A poll will go out to vote on topics for upcoming sessions.</li>
                 <li>Strong interest in a future session on GitHub Copilot <strong>agents</strong> — tools, models, and orchestration patterns.</li>
                 <li>Next monthly session: <strong>October 23, 2026, 11:00 AM–12:00 PM PT</strong> — Agentic Development with GitHub Copilot.</li>
+              </ul>
+            </section>
+            <section class="notes-panel" id="november-18-notes" aria-labelledby="november-18-notes-heading">
+              <h3 id="november-18-notes-heading">November 18 notes &amp; resources</h3>
+              <p><strong>Session:</strong> Modernizing Legacy Apps with GitHub Copilot</p>
+              <h4>Azure Catalyst overview</h4>
+              <p>The following summary is based on the related <a href="https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-catalyst-one-connected-agent-led-modernization-experience-across-apps-data/4573988" target="_blank" rel="noreferrer">Azure Catalyst announcement</a>, not a transcript of the Build Guild session.</p>
+              <p>Microsoft describes Azure Catalyst as a connected modernization experience that brings Azure Migrate and GitHub Copilot modernization together across applications, data, and infrastructure.</p>
+              <ul>
+                <li><strong>Discover:</strong> Map workloads, dependencies, and application logic to understand the existing estate.</li>
+                <li><strong>Decide and design:</strong> Compare costs and business value, prioritize workloads, and plan landing zones and migration waves.</li>
+                <li><strong>Execute:</strong> Use agent-assisted workflows to migrate infrastructure and modernize applications and databases, including Java and .NET workloads.</li>
+                <li><strong>Govern and secure:</strong> Apply shared standards and reusable skills, and address vulnerabilities during modernization. The blog distinguishes public-preview capabilities from those generally available.</li>
+              </ul>
+              <h4>Recorded Microsoft Ignite 2026 sessions</h4>
+              <p>Watch the related sessions on the Microsoft Events YouTube channel:</p>
+              <ul>
+                <li><a href="https://www.youtube.com/watch?v=eKznflnKomA" target="_blank" rel="noreferrer">BRK412: Rethink modernization end to end with agents</a></li>
+                <li><a href="https://www.youtube.com/watch?v=D7tuX_kMWO8" target="_blank" rel="noreferrer">BRK409: Modernize faster with AI-powered discovery, planning, and execution</a></li>
+                <li><a href="https://www.youtube.com/watch?v=I4RmpEAA_bE" target="_blank" rel="noreferrer">BRK410: Accelerating Java, .NET, and database modernization with agents</a></li>
+                <li><a href="https://www.youtube.com/watch?v=N12e3ITrZuo" target="_blank" rel="noreferrer">BRK411: Beyond code conversion: Business-led modernization with AI</a></li>
+                <li><a href="https://www.youtube.com/watch?v=I27UYrukuAw" target="_blank" rel="noreferrer">INV643: AI infrastructure from cloud to edge</a></li>
+                <li><a href="https://www.youtube.com/watch?v=elx2sMWmUmc" target="_blank" rel="noreferrer">BRK362: Data foundations for modern apps, AI, and agents</a></li>
+                <li><a href="https://www.youtube.com/watch?v=ezLm-8qK53A" target="_blank" rel="noreferrer">BRK427: Plan, migrate, operate Linux estates with Azure and GitHub Copilot</a></li>
+                <li><a href="https://www.youtube.com/watch?v=6yc6Ja05rvE" target="_blank" rel="noreferrer">BRK451: Accelerate your move to PostgreSQL with AI-assisted migration</a></li>
+                <li><a href="https://www.youtube.com/watch?v=xxDM9QUTAXE" target="_blank" rel="noreferrer">BRK424: Modernize legacy integration with Azure Logic Apps</a></li>
+                <li><a href="https://www.youtube.com/watch?v=rB_2QQKZdAY" target="_blank" rel="noreferrer">THR894: Landing zones in minutes with agentic deployment on Azure</a></li>
+                <li><a href="https://www.youtube.com/watch?v=daRdbK1ixqk" target="_blank" rel="noreferrer">THR896: Bring VMware workloads to Azure and modernize with confidence</a></li>
               </ul>
             </section>
           </div>
