@@ -59,6 +59,13 @@ class CommunityTests(unittest.TestCase):
         self.assertEqual(article.published.tzinfo, timezone.utc)
         self.assertEqual(article.topics, ("GitHub Copilot",))
 
+    def test_parse_feed_with_current_github_blog_domain(self):
+        article, = parse_feed(
+            self.rss(url="https://blog.github.com/news/test/?utm_source=rss#section"),
+            *FEEDS[1],
+        )
+        self.assertEqual(article.url, "https://blog.github.com/news/test")
+
     def test_invalid_feeds_and_metadata_fail(self):
         for content in (
             "not xml", "<rss><channel/></rss>", self.rss(date="invalid"),
@@ -95,7 +102,8 @@ class CommunityTests(unittest.TestCase):
         for url in (
             "http://github.blog/news", "https://github.blog.evil.test/news",
             "https://github.blog@evil.test/news", "https://example.com/news",
-            "https://github.blog/",
+            "https://github.blog/", "http://blog.github.com/news",
+            "https://blog.github.com.evil.test/news", "https://blog.github.com@evil.test/news",
         ):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 canonical_url(url)

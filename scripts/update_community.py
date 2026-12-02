@@ -72,7 +72,7 @@ def canonical_url(value):
     parts = urlsplit(value)
     if (
         parts.scheme != "https"
-        or parts.netloc not in {"devblogs.microsoft.com", "github.blog"}
+        or parts.netloc not in {"devblogs.microsoft.com", "github.blog", "blog.github.com"}
         or not parts.path.strip("/")
     ):
         raise ValueError(f"Unexpected article URL: {value!r}")
